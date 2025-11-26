@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Café | Café de Especialidad</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecera-principal">
+        <div class="logo">☕ Aroma<span class="resaltado">Café</span></div>
+
+        <button id="boton-menu" class="boton-menu" aria-label="Abrir menú">☰</button>
+
+        <nav id="navegacion-principal" class="menu-navegacion">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Reserva</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="contenido-hero">
+                <h1>Despierta tus sentidos</h1>
+                <p>El mejor café de especialidad, tostado artesanalmente en la ciudad.</p>
+                <button id="boton-cta" class="boton-primario">Ver Menú</button>
+            </div>
+        </section>
+
+
+        <section id="nosotros" class="contenedor seccion-nosotros">
+            <div class="contenido-nosotros">
+                <h2>Nuestra Historia</h2>
+                <p>En Aroma Café, no solo servimos café; creamos experiencias. Desde nuestros humildes comienzos como un
+                    pequeño carrito de café hasta convertirnos en el lugar favorito de reunión del barrio, nuestra
+                    pasión siempre ha sido la calidad.</p>
+                <p>Trabajamos directamente con agricultores locales para asegurar que cada grano cuente una historia de
+                    sostenibilidad y amor por la tierra.</p>
+            </div>
+            <div class="imagen-nosotros"></div>
+        </section>
+
+
+        <section id="menu" class="contenedor">
+            <h2>Nuestros Favoritos</h2>
+            <p class="subtitulo-seccion">Elige tu compañero perfecto para hoy</p>
+
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <div class="cabecera-tarjeta cafe-1"></div>
+                    <div class="cuerpo-tarjeta">
+                        <h3>Cappuccino</h3>
+                        <p>Espresso doble con leche texturizada y cacao.</p>
+                        <span class="precio">$1.500</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="cabecera-tarjeta cafe-2"></div>
+                    <div class="cuerpo-tarjeta">
+                        <h3>Latte Art</h3>
+                        <p>Suave y cremoso, con el mejor arte latte.</p>
+                        <span class="precio">$2.000</span>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="cabecera-tarjeta cafe-3"></div>
+                    <div class="cuerpo-tarjeta">
+                        <h3>Cold Brew</h3>
+                        <p>Macerado en frío por 12 horas. Intenso y refrescante.</p>
+                        <span class="precio">$2.500</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="contenedor seccion-testimonios">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <div class="contenedor-tarjetas">
+                <div class="tarjeta-testimonio">
+                    <p>"El mejor café de la ciudad, sin duda. El ambiente es perfecto para trabajar o charlar."</p>
+                    <h4>- María G.</h4>
+                </div>
+                <div class="tarjeta-testimonio">
+                    <p>"Me encanta el Cold Brew, es mi energía de todas las mañanas. ¡Súper recomendado!"</p>
+                    <h4>- Carlos R.</h4>
+                </div>
+                <div class="tarjeta-testimonio">
+                    <p>"La atención es de primera y los postres son deliciosos. Volveré pronto."</p>
+                    <h4>- Ana P.</h4>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contenedor seccion-contacto">
+            <h2>Reserva tu Mesa</h2>
+            <form id="formulario-contacto">
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Email" required>
+                <input type="datetime-local" required>
+                <button type="submit" class="boton-secundario">Enviar Reserva</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenido-footer">
+            <div class="columna-footer">
+                <h3>Aroma Café</h3>
+                <p>Tu refugio diario para el mejor café y buena compañía.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Horarios</h3>
+                <ul>
+                    <li>Lun - Vie: 7:00 AM - 20:00 PM</li>
+                    <li>Sábados: 8:00 AM - 13:00 PM</li>
+                </ul>
+            </div>
+            <div class="columna-footer">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>📍 Blvd. Oroño 734, Rosario, Santa Fe</li>
+                    <li>📞 +54 341 602-3709</li>
+                    <li>✉️ aromacafe@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-inferior">
+            <p>&copy; 2025 Aroma Café. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

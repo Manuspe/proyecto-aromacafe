@@ -1,0 +1,332 @@
+:root {
+    --color-primario: #8B4513;
+    /* Marrón café */
+    --color-secundario: #D2691E;
+    /* Chocolate */
+    --color-fondo: #FFF8DC;
+    /* Crema */
+    --color-texto: #3E2723;
+    /* Marrón oscuro */
+    --blanco: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+/* Header */
+.cabecera-principal {
+    background-color: var(--blanco);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Lora', serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+.resaltado {
+    color: var(--color-secundario);
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-navegacion a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    color: var(--color-secundario);
+}
+
+.boton-menu {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--color-primario);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('imagenes/foto-general.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-family: 'Lora', serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.boton-primario {
+    background-color: var(--color-secundario);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.boton-primario:hover {
+    transform: scale(1.05);
+}
+
+/* Contenedores y Flexbox */
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background: var(--blanco);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    min-width: 280px;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+}
+
+.cabecera-tarjeta {
+    height: 200px;
+    background-color: #ddd;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Imágenes */
+.cafe-1 {
+    background-image: url('imagenes/capuccino.jpg');
+}
+
+.cafe-2 {
+    background-image: url('imagenes/macchiato.jpg');
+}
+
+.cafe-3 {
+    background-image: url('imagenes/cold-coffee.jpg');
+}
+
+.cuerpo-tarjeta {
+    padding: 1.5rem;
+}
+
+.precio {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--color-primario);
+    font-size: 1.2rem;
+}
+
+/* Sección Sobre Nosotros */
+.seccion-nosotros {
+    background-color: var(--blanco);
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    text-align: left;
+    overflow: hidden;
+}
+
+.contenido-nosotros {
+    flex: 1;
+    padding: 20px;
+}
+
+.imagen-nosotros {
+    flex: 1;
+    height: 400px;
+    background-image: url('imagenes/foto-general.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Sección Testimonios */
+.seccion-testimonios {
+    background-color: var(--color-primario);
+    color: var(--blanco);
+}
+
+.seccion-testimonios h2 {
+    color: var(--blanco);
+}
+
+.tarjeta-testimonio {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 10px;
+    font-style: italic;
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Formulario */
+.seccion-contacto {
+    background-color: var(--color-fondo);
+    margin-bottom: 0;
+    padding-bottom: 4rem;
+}
+
+.seccion-contacto form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 15px;
+    background: var(--blanco);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.boton-secundario {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #2c1810;
+    color: #e0e0e0;
+    padding: 3rem 0;
+    margin-top: 0;
+}
+
+.contenido-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    gap: 2rem;
+}
+
+.columna-footer {
+    flex: 1;
+    min-width: 200px;
+}
+
+.columna-footer h3 {
+    color: var(--color-secundario);
+    margin-bottom: 1rem;
+}
+
+.columna-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.columna-footer ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-inferior {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .menu-navegacion {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: var(--blanco);
+        padding: 20px 0;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu-navegacion.activo {
+        display: block;
+    }
+
+    .menu-navegacion ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .boton-menu {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .seccion-nosotros {
+        flex-direction: column;
+    }
+
+    .contenido-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
